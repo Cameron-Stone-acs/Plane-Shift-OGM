@@ -6,10 +6,10 @@ public class GroundCheck : MonoBehaviour
 
     private void OnTriggerStay(Collider other)
     {
-        if (other.CompareTag("Ground")) isGrounded = true;
+        if (!other.CompareTag("Player")) isGrounded = true;
     }
     private void OnTriggerExit(Collider other)
     {
-        if (other.CompareTag("Ground")) isGrounded = false;
+        if (!other.CompareTag("Player")) isGrounded = false;
     }
 }
